@@ -1,0 +1,2 @@
+- Event Storming
+- Diagrama DDD
