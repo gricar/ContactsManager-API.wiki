@@ -1,4 +1,4 @@
-- **Configuração do Ambiente de Desenvolviment**o: Passo a passo para configurar o projeto localmente (instalação do .NET SDK, banco de dados, dependências, etc.).
+- **Configuração do Ambiente de Desenvolviment**o: Passo a passo para configurar o projeto localmente (instalação do .NET SDK 8, banco de dados, dependências, etc.).
 - **Banco de Dados**: Instruções sobre como configurar o banco de dados e rodar as migrações iniciais.
 - **CI/CD**: Explicação de como o pipeline de integração contínua (CI) e entrega contínua (CD) foi configurado (ex: GitHub Actions, Azure DevOps).
 
