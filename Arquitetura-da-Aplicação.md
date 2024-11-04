@@ -1,6 +1,14 @@
-- Event Storming
-- Clean Architecture (DDD): Camadas de WebAPI, Infrastructure, Domain, Application Logistics.
-- Diagrama Entidade Relacional (DER): Banco de Dados SQL Server -> Definir relacionamentos entre entidades
+O projeto segue as práticas do Domain-Driven Design (DDD) e Clean Architecture, resultando em uma arquitetura bem-organizada e resiliente a mudanças.
+
+* DDD (Domain-Driven Design): O modelo de domínio foi cuidadosamente estruturado para capturar as regras de negócio de forma explícita. Isso significa que as operações de criação e atualização de contatos são definidas de acordo com as regras do domínio, encapsulando a lógica diretamente nas entidades.
+
+* Clean Architecture: A API é separada em camadas, permitindo baixo acoplamento e alta coesão entre as diferentes partes do sistema:
+
+1. Camada de Domínio: Contém entidades e regras de negócio.
+2. Camada de Aplicação: Inclui os casos de uso e serviços necessários para realizar operações do sistema.
+3. Camada de Infraestrutura: Gerencia a persistência dos dados e as interações externas.
+Essa estrutura ajuda a manter o código limpo, testável e flexível para evoluções futuras.
+
 
 ### Princípios SOLID
 
