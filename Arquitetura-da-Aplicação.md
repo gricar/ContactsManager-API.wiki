@@ -1,8 +1,8 @@
 O projeto segue as práticas do Domain-Driven Design (DDD) e Clean Architecture, resultando em uma arquitetura bem-organizada e resiliente a mudanças.
 
-* DDD (Domain-Driven Design): O modelo de domínio foi cuidadosamente estruturado para capturar as regras de negócio de forma explícita. Isso significa que as operações de criação e atualização de contatos são definidas de acordo com as regras do domínio, encapsulando a lógica diretamente nas entidades.
+* **DDD (Domain-Driven Design)**: O modelo de domínio foi cuidadosamente estruturado para capturar as regras de negócio de forma explícita. Isso significa que as operações de criação e atualização de contatos são definidas de acordo com as regras do domínio, encapsulando a lógica diretamente nas entidades.
 
-* Clean Architecture: A API é separada em camadas, permitindo baixo acoplamento e alta coesão entre as diferentes partes do sistema:
+* **Clean Architecture**: A API é separada em camadas, permitindo baixo acoplamento e alta coesão entre as diferentes partes do sistema:
 
 1. Camada de Domínio: Contém entidades e regras de negócio.
 2. Camada de Aplicação: Inclui os casos de uso e serviços necessários para realizar operações do sistema.
