@@ -4,9 +4,9 @@ O projeto segue as práticas do Domain-Driven Design (DDD) e Clean Architecture,
 
 * **Clean Architecture**: A API é separada em camadas, permitindo baixo acoplamento e alta coesão entre as diferentes partes do sistema:
 
-1. Camada de Domínio: Contém entidades e regras de negócio.
-2. Camada de Aplicação: Inclui os casos de uso e serviços necessários para realizar operações do sistema.
-3. Camada de Infraestrutura: Gerencia a persistência dos dados e as interações externas.
+    - **Camada de Domínio**: Contém entidades e regras de negócio.
+    - **Camada de Aplicação**: Inclui os casos de uso e serviços necessários para realizar operações do sistema.
+    - **Camada de Infraestrutura**: Gerencia a persistência dos dados e as interações externas.
 Essa estrutura ajuda a manter o código limpo, testável e flexível para evoluções futuras.
 
 
