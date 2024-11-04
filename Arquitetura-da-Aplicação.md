@@ -7,7 +7,8 @@ O projeto segue as práticas do Domain-Driven Design (DDD) e Clean Architecture,
     - **Camada de Domínio**: Contém entidades e regras de negócio.
     - **Camada de Aplicação**: Inclui os casos de uso e serviços necessários para realizar operações do sistema.
     - **Camada de Infraestrutura**: Gerencia a persistência dos dados e as interações externas.
-Essa estrutura ajuda a manter o código limpo, testável e flexível para evoluções futuras.
+
+![DDD!](https://miro.medium.com/v2/resize:fit:640/format:webp/1*sura91gPMoCjPNvZWsAO_g.png "Clean Architecture design pattern")
 
 
 ### Princípios SOLID
